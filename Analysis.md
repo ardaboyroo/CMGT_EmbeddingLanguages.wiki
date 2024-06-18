@@ -3,15 +3,14 @@ Embedding languages involves integrating one programming language within another
 
 ### Justification
 
-Embedding Lua into C++ offers several key benefits, making development more flexible, faster, and easier to manage. Lua is a lightweight and efficient scripting language that works well with C++, allowing for quick changes and testing. This is especially useful in game development, where game rules, character behaviour, and event scripting can be done in Lua. This means designers can make adjustments without needing deep programming knowledge. As Tim Sweeney from Epic Games says, "The ability to script in a high-level language is invaluable. It allows non-programmers to directly contribute to game development" (Sweeney, 2005).
+Embedding Lua into C++ offers several key benefits, making development more flexible, faster, and easier to manage. Lua is a lightweight and efficient scripting language that works well with C++, allowing for quick changes and testing. This is especially useful in game development, where game rules, character behaviour, and event scripting can be done in Lua. This means designers can make adjustments without needing deep programming knowledge.
 
 Lua is very efficient, using little memory and running quickly, which is important for performance-heavy applications. For example, Blizzard Entertainment used Lua to handle the user interface in World of Warcraft, allowing players to customize their interfaces without slowing down the game (Blizzard Entertainment, 2005). This efficiency is vital for keeping high performance in real-time systems like games. Lua’s simple interface with C++ makes it easy to embed, letting the two languages work together smoothly. Adobe Lightroom uses Lua for scripting, enabling users to automate tasks and enhance the software’s functionality (Adobe Systems, 2007). Abstracting the functionalities of a program written in a complex language to a more simple and user-friendly language offers great benefits.
 
 ### References:
 
-- Sweeney, T. (2005). On the value of scripting in game development. Epic Games.
-- Blizzard Entertainment. (2005). World of Warcraft UI customization using Lua.
-- Adobe Systems. (2007). Lua scripting in Adobe Lightroom.
+- Blizzard Entertainment. (2005). World of Warcraft UI customization using Lua. https://www.wowinterface.com/downloads/info4222-WoWUIDesigner.html
+- Adobe Systems. (2007). Lua scripting in Adobe Lightroom. https://developer.adobe.com/lightroom-classic/
 
 The prototype uses the latest lua54.dll library from [lua.org](https://lua.org/). The base code for this prototype can be found [here](https://github.com/ardaboyroo/CMGT_EmbeddingLanguages/blob/main/LuaEmbedding.cpp).
 
